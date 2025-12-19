@@ -4,7 +4,7 @@ import subprocess
 import time
 from pathlib import Path
 
-BASE = Path.home() / "embedded_lab"
+BASE = Path(__file__).resolve().parents[1]
 LOG_DIR = BASE / "logs"
 LOG_FILE = LOG_DIR / "device.log"
 APP = BASE / "device_app.sh"
